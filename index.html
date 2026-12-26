@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BADLAY CLIENT</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background:#05090d;
+  color:white;
+  font-family:Arial,sans-serif;
+}
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:22px 8%;
+  border-bottom:1px solid #102832;
+}
+.logo { font-size:25px; font-weight:900; }
+.logo span { color:#00dfff; }
+nav a {
+  color:white;
+  text-decoration:none;
+  margin-left:18px;
+  font-size:13px;
+}
+.hero {
+  min-height:75vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px 20px;
+  background:radial-gradient(ellipse,#07313c 0%,#05090d 65%);
+}
+.hero h1 {
+  font-size:clamp(42px,9vw,75px);
+  font-weight:900;
+}
+.hero h1 span { color:#00dfff; }
+.hero p {
+  color:#aab8c0;
+  margin:18px 0 30px;
+}
+.buttons {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+.btn {
+  padding:16px 25px;
+  border:1px solid #00dfff;
+  border-radius:6px;
+  color:#00dfff;
+  text-decoration:none;
+  font-weight:bold;
+}
+.primary {
+  background:#00dfff;
+  color:#001014;
+}
+section {
+  padding:65px 8%;
+  text-align:center;
+}
+section h2 {
+  color:#00dfff;
+  margin-bottom:20px;
+}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:18px;
+  margin-top:30px;
+}
+.card {
+  background:#0b151c;
+  border:1px solid #12313b;
+  padding:28px 18px;
+  border-radius:10px;
+}
+.card h3 { color:#00dfff; margin-bottom:12px; }
+.card p { color:#aab8c0; }
+footer {
+  padding:30px;
+  text-align:center;
+  color:#71828c;
+  border-top:1px solid #12313b;
+}
+@media(max-width:600px) {
+  header { padding:18px; }
+  nav a { margin-left:8px; font-size:11px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BADLAY<span>.</span></div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#download">Download</a>
+    <a href="#discord">Discord</a>
+  </nav>
+</header>
+
+<main class="hero">
+  <h1>BADLAY <span>CLIENT</span></h1>
+  <p>UNLEASH YOUR GAME.</p>
+  <div class="buttons">
+    <a href="#download" class="btn primary">DOWNLOAD CLIENT</a>
+    <a href="#discord" class="btn">JOIN DISCORD</a>
+  </div>
+</main>
+
+<section id="features">
+  <h2>WHY BADLAY?</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>PERFORMANCE</h3>
+      <p>Uma experiência otimizada para Minecraft.</p>
+    </div>
+    <div class="card">
+      <h3>MODS</h3>
+      <p>Recursos integrados para sua gameplay.</p>
+    </div>
+    <div class="card">
+      <h3>PVP</h3>
+      <p>Uma experiência focada em Minecraft PvP.</p>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <h2>DOWNLOAD BADLAY</h2>
+  <p>Em breve, disponibilizaremos a versão oficial.</p>
+</section>
+
+<section id="discord">
+  <h2>JOIN OUR COMMUNITY</h2>
+  <p>Nosso servidor Discord será anunciado em breve.</p>
+</section>
+
+<footer>
+  © 2026 BADLAY CLIENT. All rights reserved.
+</footer>
+
+</body>
+</html>
